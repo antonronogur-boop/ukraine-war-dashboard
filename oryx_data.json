@@ -21,11 +21,11 @@
       "antitank": "Páncéltörő rendszer",
       "support": "Támogató / műszaki eszköz"
     },
-    "generated_at": "2026-12-16 02:56",
+    "generated_at": "2026-12-22 14:59",
     "export_version": 2,
     "classification": {
       "russia": {
-        "reference_sheet": "2026-12-16",
+        "reference_sheet": "2026-12-22",
         "reclassified_rows": 11905,
         "unknown_types": 0
       },
